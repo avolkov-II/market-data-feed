@@ -1,0 +1,42 @@
+# Rust build artifacts
+target/
+**/*.rs.bk
+
+# DPDK build artifacts
+dpdk/
+libdpdk*.so
+dpdk-*.tar.xz
+
+# Build output
+build/
+*.o
+*.a
+*.so
+*.dylib
+*.d
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+logs/
+
+# Core dumps
+core.*
+
+# Test artifacts
+*.pcap
+*.pcapng
