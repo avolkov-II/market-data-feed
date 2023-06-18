@@ -1,0 +1,42 @@
+{
+    "eal": {
+        "memory_channels": 4,
+        "hugepage_memory_mb": 1024,
+        "core_mask": "0x3",
+        "pci_whitelist": ["0000:03:00.0", "0000:03:00.1"],
+        "extra_args": ["--no-huge", "--log-level=7"]
+    },
+    "port": {
+        "pci_address": "0000:03:00.0",
+        "rx_queues": 2,
+        "rx_descriptors": 4096,
+        "rss_enabled": true,
+        "mac_address": "",
+        "mtu": 9000,
+        "flow_steering": true
+    },
+    "subscriptions": [
+        {
+            "group_addr": "224.0.113.1",
+            "port": 10100,
+            "source_addr": "192.168.10.1",
+            "vlan_id": 0
+        },
+        {
+            "group_addr": "224.0.113.2",
+            "port": 10101,
+            "source_addr": null,
+            "vlan_id": 0
+        }
+    ],
+    "session": {
+        "max_sequence_gap": 100,
+        "session_timeout_secs": 300,
+        "expected_session_id": "NASDAQ-ITCH-5"
+    },
+    "protocol": {
+        "protocol": "ITCH",
+        "gap_fill_enabled": true,
+        "timestamp_resolution_ns": 1
+    }
+}
